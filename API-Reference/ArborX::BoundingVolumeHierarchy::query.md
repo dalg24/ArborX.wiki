@@ -41,11 +41,11 @@ Following the usual convention, `offsets(n) == indices.size()`, where `n` is the
 ## Parameters
 | | | |
 | --: | --- | :-- |
-| **`space`** | **-** | execution space that specifies where to execute code |
-| **`predicates`** | **-** | predicates to check against the primitives |
-| **`callback`** | **-** | callable function object to invoke when a primitive satisfies a predicate |
-| **`indices`** | **-** | position of the primitives that satisfy the predicates |
-| **`offsets`** | **-** | predicate offsets in indices |
+| **`space`** | - | execution space that specifies where to execute code |
+| **`predicates`** | - | predicates to check against the primitives |
+| **`callback`** | - | callable function object to invoke when a primitive satisfies a predicate |
+| **`indices`** | - | position of the primitives that satisfy the predicates |
+| **`offsets`** | - | predicate offsets in indices |
 
 #### Type requirements
 * `MemorySpace` must be accessible from `ExecutionSpace`. (`Kokkos::SpaceAccessibility<ExecutionSpace, MemorySpace>::accessible` must be `true`.)
@@ -56,7 +56,7 @@ Following the usual convention, `offsets(n) == indices.size()`, where `n` is the
   * [`ArborX::nearest()`](Predicates#arborxnearest)
   * [`ArborX::intersects()`](Predicates#arborxintersects)
 * TODO `Callback`
-* `Indices` and `Offsets` must be (managed) Kokkos views of integral types accessibles from `ExecutionSpace`. 
+* `Indices` and `Offsets` must be (managed) Kokkos views of integral types accessibles from `ExecutionSpace`.
 
 ## Return value
 (none)

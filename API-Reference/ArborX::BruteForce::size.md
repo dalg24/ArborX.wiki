@@ -12,7 +12,7 @@ The number of elements in the data structure.
 ## Complexity
 Constant.
 ## See also
-[`empty`](ArborX%3A%3ABruteForce%3A%3Aempty)
-: checks whether the data structure is empty.  
-[`bounds`](ArborX%3A%3ABruteForce%3A%3Abounds)
-: returns the bounding volume that contains all elements.
+| | |
+| - | - |
+| [`empty`](ArborX%3A%3ABruteForce%3A%3Aempty) | checks whether the data structure is empty |
+| [`bounds`](ArborX%3A%3ABruteForce%3A%3Abounds) | returns the bounding volume that contains all elements |

@@ -12,5 +12,6 @@ Checks if the data structure has no elements.
 ## Complexity
 Constant.
 ## See also
-[`size`](ArborX%3A%3ABruteForce%3A%3Asize)
-: returns the number of elements.
+| | |
+| - | - |
+| [`size`](ArborX%3A%3ABruteForce%3A%3Asize) | returns the number of elements |
